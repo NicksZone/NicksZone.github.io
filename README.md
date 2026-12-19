@@ -2,7 +2,7 @@
 
 Personal portfolio site for [NicksZone](https://github.com/NicksZone), published at <https://nickszone.github.io/>.
 
-The site is a static, dependency-free HTML page. Public projects are ordered from most to least substantial: three featured spotlights with screenshots, then a grid with animated previews. Private projects are listed without source links.
+The site is a static, dependency-free HTML page. Public projects are ordered from most to least substantial: three featured spotlights with screenshots, then a grid with animated previews.
 
 ## Publishing
 
@@ -10,4 +10,4 @@ The `Deploy portfolio` GitHub Actions workflow publishes the site to GitHub Page
 
 ## Updating project details
 
-Edit the project cards in `index.html`. Screenshots live in `assets/projects/` and come from each project's own repository. Private entries intentionally do not link to their repositories.
+Edit the project cards in `index.html`. Screenshots live in `assets/projects/` and come from each project's own repository.
